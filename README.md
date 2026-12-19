@@ -2,6 +2,8 @@
 
 Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Business Analytics at Park University with a background in finance and accounting. My projects explore where customers run into problems, how teams plan staffing, and how students find campus resources.
 
+[**View all seven project walkthroughs**](https://github.com/Steve0a/Steve0a/blob/main/PROJECTS.md) · Screenshots, process diagrams, charts and code
+
 **Featured project** · [Walmart customer experience](https://github.com/Steve0a/Walmart-cx-analysis) — 52% of reviews for one Kansas City store were positive. Checkout and Auto Care drew the most negative feedback.
 
 ## 📚 Data Science Portfolio
