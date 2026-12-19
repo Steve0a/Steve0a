@@ -1,16 +1,37 @@
-## Hi there 👋
+![Steve Oduro Amoyaw, Data and Product Analyst](https://raw.githubusercontent.com/Steve0a/Steve0a/main/banner.svg)
 
-<!--
-**Steve0a/Steve0a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m Steve 👋 I studied finance and accounting and now study Information Systems and Business Analytics at Park University. I use data to investigate business problems and build tools people can use.
 
-Here are some ideas to get you started:
+**Featured project** · [Walmart customer experience](https://github.com/Steve0a/Walmart-cx-analysis) — 52% of reviews for one Kansas City store were positive. Checkout and Auto Care drew the most negative feedback.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Data Science Portfolio
+
+| Area | Selected work |
+| :--- | :--- |
+| **SQL Projects** | Banking complaints — Designed a PostgreSQL schema linking complaints to banks, products and responses. |
+| **Python Projects** | [Walmart reviews](https://github.com/Steve0a/Walmart-cx-analysis) — Compared customer sentiment across departments and over time. |
+| **Visualization Projects** | [Tableau workforce dashboard](https://public.tableau.com/app/profile/steve.o.a/viz/HRDashboard_17909717904240/HRDetails) — Explore hiring, departures and pay by role. |
+| **Excel** | [HR data preparation](https://github.com/Steve0a/hr-workforce-analytics-dashboard) — Reviewed salary and employment dates in a fictional workforce dataset before building the dashboard. |
+| **Data Engineering Projects** | [CPT news pipeline](https://github.com/Steve0a/cpt-myth-buster/tree/main/scripts) — Collected news daily and routed AI labels to a human reviewer before publication. |
+
+### 🧭 Product Management Portfolio
+
+- [Park Clubs Portal](https://github.com/Steve0a/park-clubs-portal-demo) — Prototyped how students discover, join or start a campus organization.
+- [Amazon fulfillment journey](https://github.com/Steve0a/interactive-bpmn-amazon-fc) — Mapped who handles each step from the inbound truck to delivery.
+
+### 📈 Financial Planning & Analysis (FP&A) Portfolio
+
+**Workforce planning example** · Using the [workforce dashboard](https://github.com/Steve0a/hr-workforce-analytics-dashboard), I’d compare salaries by role before budgeting for new hires. At an assumed $60,000 a year, moving three start dates from July to October reduces this year’s base pay expense by **$45,000**. Annual salary commitments stay the same.
+
+### 🛡️ Cyber GRC Portfolio
+
+**AI governance and risk** · [CPT Myth-Buster](https://github.com/Steve0a/cpt-myth-buster) checks quotes against saved official sources. In my tests, the check blocked one unverified quote. A human reviews news labels before publication.
+
+### 🛠️ Tools
+
+**Analysis** · SQL, PostgreSQL, Python, pandas, Excel  
+**Visualization** · Tableau, Power BI, Streamlit
+
+### 👋 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/steveoduroamoyaw/) · [Substack](https://growthsteve.substack.com/) · [Extern portfolio](https://extern.com/portfolios/steve-oduro-amoyaw?utm_source=portfolio&utm_medium=referral&utm_campaign=3c768b04-ab6b-4508-97fc-5960e335602f&utm_content=copy_editor&portfolio_code=3c768b04-ab6b-4508-97fc-5960e335602f)
