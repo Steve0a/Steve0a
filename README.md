@@ -14,19 +14,25 @@ Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Busines
 | **Excel** | [HR data preparation](https://github.com/Steve0a/hr-workforce-analytics-dashboard) — Reviewed salary and employment dates in a fictional workforce dataset before building the dashboard. |
 | **Data Engineering Projects** | [CPT news pipeline](https://github.com/Steve0a/cpt-myth-buster/tree/main/scripts) — Collected news daily and routed AI labels to a human reviewer before publication. |
 
-### 🧭 Product Management Portfolio
+## 🧭 Product Management Portfolio
 
-- [Amazon People Analytics](https://github.com/Steve0a/Amazon-People-Analytics) — Analyzed 124 reviews and 8 worker videos to design a two-week break pilot for fulfillment center associates.
-- [Employee Groups Portal](https://github.com/Steve0a/park-clubs-portal-demo) — Adapted Park’s student clubs workflow into an HR prototype for membership requests, new group proposals and status tracking.
-- [Amazon fulfillment journey](https://github.com/Steve0a/interactive-bpmn-amazon-fc) — Mapped who handles each step from the inbound truck to delivery.
+| Area | Selected work |
+| :--- | :--- |
+| **User research** | [Amazon People Analytics](https://github.com/Steve0a/Amazon-People-Analytics) — Analyzed 124 reviews and 8 worker videos to design a two-week break pilot for fulfillment center associates. |
+| **Product prototyping** | [Employee Groups Portal](https://github.com/Steve0a/park-clubs-portal-demo) — Adapted Park’s student clubs workflow into an HR prototype for membership requests, new group proposals and status tracking. |
+| **Process mapping** | [Amazon fulfillment journey](https://github.com/Steve0a/interactive-bpmn-amazon-fc) — Mapped who handles each step from the inbound truck to delivery. |
 
-### 📈 Financial Planning & Analysis (FP&A) Portfolio
+## 📈 Financial Planning & Analysis (FP&A) Portfolio
 
-**Workforce planning example** · Using the [workforce dashboard](https://github.com/Steve0a/hr-workforce-analytics-dashboard), I’d compare salaries by role before budgeting for new hires. At an assumed $60,000 a year, moving three start dates from July to October reduces this year’s base pay expense by **$45,000**. Annual salary commitments stay the same.
+| Area | Selected work |
+| :--- | :--- |
+| **Workforce planning example** | Using the [workforce dashboard](https://github.com/Steve0a/hr-workforce-analytics-dashboard), I’d compare salaries by role before budgeting for new hires. At an assumed $60,000 a year, moving three start dates from July to October reduces this year’s base pay expense by **$45,000**. Annual salary commitments stay the same. |
 
-### 🛡️ Cyber GRC Portfolio
+## 🛡️ Cyber GRC Portfolio
 
-**AI governance and risk** · [CPT Myth-Buster](https://github.com/Steve0a/cpt-myth-buster) checks quotes against saved official sources. In my tests, the check blocked one unverified quote. A human reviews news labels before publication.
+| Area | Selected work |
+| :--- | :--- |
+| **AI governance and risk** | [CPT Myth-Buster](https://github.com/Steve0a/cpt-myth-buster) checks quotes against saved official sources. In my tests, the check blocked one unverified quote. A human reviews news labels before publication. |
 
 ### 🛠️ Tools
 
