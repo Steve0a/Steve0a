@@ -17,7 +17,7 @@ Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Busines
 ### 🧭 Product Management Portfolio
 
 - [Amazon People Analytics](https://github.com/Steve0a/Amazon-People-Analytics) — Analyzed 124 reviews and 8 worker videos to design a two-week break pilot for fulfillment center associates.
-- [Park Clubs Portal](https://github.com/Steve0a/park-clubs-portal-demo) — Prototyped how students discover, join or start a campus organization.
+- [Employee Groups Portal](https://github.com/Steve0a/park-clubs-portal-demo) — Adapted Park’s student clubs workflow into an HR prototype for membership requests, new group proposals and status tracking.
 - [Amazon fulfillment journey](https://github.com/Steve0a/interactive-bpmn-amazon-fc) — Mapped who handles each step from the inbound truck to delivery.
 
 ### 📈 Financial Planning & Analysis (FP&A) Portfolio
