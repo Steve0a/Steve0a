@@ -112,25 +112,22 @@ A new employee wants to start an operations roundtable. Is there already a group
 
 ## Walmart reviews
 
-A store manager sees a mix of five-star reviews and frustrated comments. Where should the team look first? I analyzed public Google reviews of Walmart Supercenter #4553 in Kansas City to find which parts of the shopping experience drew repeated complaints.
-
-![Sentiment distribution for one Kansas City store](https://raw.githubusercontent.com/Steve0a/Walmart-cx-analysis/main/images/3_Sentiment_Chart.png)
+Where should a store manager test a service change first? I analyzed 198 Google Maps reviews for Walmart Supercenter #4553 in Kansas City. Half of the 56 reviews mentioning checkout scored negative.
 
 ### How I approached it
 
-1. Prepare the data — I cleaned review text in Python and checked common words.
+1. I checked the review IDs for duplicates and prepared the text in Python.
+2. I used VADER to classify sentiment and compared scores with star ratings. Overall, 103 reviews were positive, 81 negative and 14 neutral.
+3. I separated store departments from broader themes. Staff appeared in 33 negative reviews and checkout in 28. One review can mention both.
+4. I proposed a 30-day test of checkout assistance using queue and response times on comparable shifts.
 
-2. Score sentiment — I used VADER to classify comments and compared those scores with star ratings.
+![Negative reviews mentioned staff 33 times and checkout 28 times](https://raw.githubusercontent.com/Steve0a/Walmart-cx-analysis/main/images/5_Store_Experience_Aspect_chart.png)
 
-3. Locate problems — I grouped feedback by department and customer experience.
+**Recommendation** · Read the flagged comments before adjusting coverage. The score describes the whole review, so a shopper might praise an employee while complaining about the wait.
 
-4. Check trends — I compared checkout and staff feedback over time.
+[Case study](https://github.com/Steve0a/Walmart-cx-analysis) · [Executive slides](https://github.com/Steve0a/Walmart-cx-analysis/blob/main/presentation/Walmart_Executive_Presentation.pdf) · [Rebuilt notebook](https://github.com/Steve0a/Walmart-cx-analysis/blob/main/notebooks/walmart_customer_analysis.ipynb)
 
-![Sentiment by store unit](https://raw.githubusercontent.com/Steve0a/Walmart-cx-analysis/main/images/4_Sentiment_Store_Units_Chart.png)
-
-**Recommendation** · 52% of reviews were positive overall, but Checkout and Auto Care drew the most negative feedback. I would start with those two teams and compare recurring complaints with wait times and service records. These findings reflect reviewers at one store.
-
-[View the project on GitHub](https://github.com/Steve0a/Walmart-cx-analysis)
+---
 
 ## Bank complaints
 

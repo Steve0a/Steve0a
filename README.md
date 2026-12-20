@@ -4,14 +4,14 @@ Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Busines
 
 [**View all seven project walkthroughs**](https://github.com/Steve0a/Steve0a/blob/main/PROJECTS.md) · Screenshots, process diagrams, charts and code
 
-**Featured project** · [Walmart customer experience](https://github.com/Steve0a/Walmart-cx-analysis) — 52% of reviews for one Kansas City store were positive. Checkout and Auto Care drew the most negative feedback.
+**Featured project** · [Walmart customer experience](https://github.com/Steve0a/Walmart-cx-analysis) — I analyzed 198 Google reviews. Half of the 56 mentioning checkout scored negative, so I proposed a 30-day service test.
 
 ## 📚 Data Science Portfolio
 
 | Area | Selected work |
 | :--- | :--- |
 | **SQL Projects** | [Banking complaints](https://github.com/Steve0a/SQL-Projects/tree/main/Banking-Customer-Complaint-Analysis-Using-SQL) — Designed a PostgreSQL schema linking complaints to banks, products and responses. |
-| **Python Projects** | [Walmart reviews](https://github.com/Steve0a/Walmart-cx-analysis) — Compared customer sentiment across departments and over time. |
+| **Python Projects** | [Walmart reviews](https://github.com/Steve0a/Walmart-cx-analysis) — Used Python and VADER to compare review sentiment with star ratings and service themes. |
 | **Visualization Projects** | [Tableau workforce dashboard](https://public.tableau.com/app/profile/steve.o.a/viz/HRDashboard_17909717904240/HRDetails) — Explore hiring, departures and pay by role. |
 | **Excel** | [HR data preparation](https://github.com/Steve0a/hr-workforce-analytics-dashboard) — Reviewed salary and employment dates in a fictional workforce dataset before building the dashboard. |
 | **Data Engineering Projects** | [CPT news pipeline](https://github.com/Steve0a/cpt-myth-buster/tree/main/scripts) — Collected news daily and routed AI labels to a human reviewer before publication. |
