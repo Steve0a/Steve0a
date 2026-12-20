@@ -2,7 +2,7 @@
 
 [Extern portfolio](https://extern.com/portfolios/steve-oduro-amoyaw#works) · [GitHub profile](https://github.com/Steve0a)
 
-[Amazon people analytics](#amazon-people-analytics) · [HR dashboard](#hr-dashboard) · [Amazon fulfillment](#amazon-fulfillment) · [CPT Myth-Buster](#cpt-myth-buster) · [Employee groups](#employee-groups) · [Walmart reviews](#walmart-reviews) · [Bank complaints](#bank-complaints)
+[Amazon people analytics](#amazon-people-analytics) · [HR dashboard](#hr-dashboard) · [Amazon fulfillment](#amazon-fulfillment) · [CPT Myth-Buster](#cpt-myth-buster) · [Employee groups](#employee-groups) · [Walmart reviews](#walmart-reviews) · [Bank complaints](#bank-complaints) · [PwC US controls review](#pwc-us-controls-review)
 
 ## Amazon people analytics
 
@@ -150,3 +150,15 @@ A customer spots a new fee on a statement and says it was the first notice they 
 **What the data can tell us** · I found a limit in the data. A complaint filed online does not prove the bank sent its notice online. My next step is to review customer narratives for the timing and wording of notices before drawing conclusions about individual banks.
 
 [View the project on GitHub](https://github.com/Steve0a/SQL-Projects/tree/main/Banking-Customer-Complaint-Analysis-Using-SQL/)
+
+---
+
+## PwC US controls review
+
+**Cyber Security Consulting job simulation on Forage** · Excel and IT audit
+
+Could someone develop a software change and release it without independent review? I compared two access lists, checked a sample emergency change against approval deadlines and reviewed payroll design controls.
+
+**Result** · One of seven accounts held both roles. The emergency change lacked dated approval evidence. I recommended resolving the access conflict first and checking deployment logs for any use of both permissions.
+
+[Full case study](cyber-grc/change-management/README.md) · [Excel example](cyber-grc/change-management/evidence/Access-review.xlsx) · [Completion screenshot](cyber-grc/change-management/evidence/Forage-completion.jpg) · [Certificate](cyber-grc/change-management/evidence/PwC-Forage-Certificate.pdf)

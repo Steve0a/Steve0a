@@ -34,7 +34,7 @@ Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Busines
 
 | Area | Selected work |
 | :--- | :--- |
-| **IT controls and audit** | [PwC US Cyber Security Consulting simulation on Forage](cyber-grc/change-management/README.md) — Used Excel to identify one conflicting access assignment and reviewed emergency change approvals. |
+| **IT controls and audit** | [PwC US Cyber Security Consulting simulation on Forage](cyber-grc/change-management/README.md) — Found one account with conflicting permissions and one emergency change missing approval evidence. [Excel test](cyber-grc/change-management/evidence/Access-review.xlsx) · [Certificate](cyber-grc/change-management/evidence/PwC-Forage-Certificate.pdf) |
 | **AI governance and risk** | [CPT Myth-Buster](https://github.com/Steve0a/cpt-myth-buster) checks quotes against saved official sources. In my tests, the check blocked one unverified quote. A human reviews news labels before publication. |
 
 ### 🛠️ Tools

@@ -1,38 +1,77 @@
-# Can one person develop and release the same change?
+# PwC US Cyber Security Consulting | IT controls review
 
-**PwC US Cyber Security Consulting job simulation on Forage** · December 2026  
-Fictional client exercise · Excel, IT general controls, risk assessment and management reporting
+**Forage job simulation** · Steve Oduro-Amoyaw · December 2026
 
-I compared four developer accounts with four accounts authorized to deploy software. One account held both roles. That access could allow a change to bypass independent review. The lists alone could not establish whether anyone had done so.
+**One of seven accounts could both develop and release software.** I recommended resolving that access conflict first, then checking past releases for evidence of independent approval.
 
-## How I tested the controls
+[Excel work sample](evidence/Access-review.xlsx) · [Forage certificate](evidence/PwC-Forage-Certificate.pdf) · [Completion screenshot](evidence/Forage-completion.jpg)
 
-| Step | What I checked | What I recommended |
+## Business problem
+
+A fictional company preparing to go public needed to know whether its controls could prevent unauthorized payments and software changes. The compliance manager needed to decide which risks to address first and what evidence would show that each fix worked.
+
+## Datasets and evidence
+
+| Input | Scope | What I checked |
 |---|---|---|
-| 1. Trace a payment | I followed a purchase from request to check signing. A purchasing coordinator could help choose the vendor and sign the check. | Require independent authorization, match the order, receipt and invoice, then reconcile bank activity separately. |
-| 2. Walk through payroll | I compared written procedures with the simulated manager’s answers. The team did not check the final design against the agreed requirements before release. | Require the payroll owner to review and sign off on the design. Sample later releases for evidence. |
-| 3. Test emergency approval | I compared one deployment with two approval deadlines. The record did not demonstrate director approval within 24 hours or board approval within five days. | Request the dated approval log and board minutes. Have a reviewer follow up on overdue approvals daily. |
-| 4. Check access | I matched every active developer ID against the deployer list in Excel. Eight memberships represented seven distinct IDs. | Confirm the account’s required role, remove the conflict, inspect recent deployments and repeat the comparison. |
+| Developer and deployment access lists | 4 active accounts on each list, 7 distinct IDs | Could anyone develop and deploy the same change? |
+| Emergency change record | 1 sampled production change | Did the record show both approvals within the required time? |
+| Payroll procedures and walkthrough | Written policy and simulated interview | Did the team verify the final design against business requirements? |
+| Purchasing and payment procedure | Request through check signing | Could one person influence vendor selection and authorize payment? |
 
-## How the Excel test works
+## Methodology
 
-The example below uses invented identifiers. Column A contains developers and column B contains deployers. In C2, I check whether the developer appears **anywhere** in the deployer list, then fill down.
+1. **Map the payment process.** I traced each handoff from purchase request to payment and identified where authorization or an independent check was missing.
+2. **Compare policy with practice.** I used follow-up questions to distinguish an undocumented configuration process from a design review the payroll team said it skipped.
+3. **Test approval timing.** I compared the deployment date with the IT director’s 24-hour deadline and the change advisory board’s five-day deadline. I checked the approver and date for each sign-off.
+4. **Match accounts in Excel.** I checked each active developer ID against the entire deployment list using `COUNTIF`. This catches matches even when the lists are sorted differently.
+
+### Excel access test
+
+![Excel example showing U02 on both lists and one flagged conflict](evidence/Access-review-preview.png)
+
+The [workbook](evidence/Access-review.xlsx) uses fictional IDs to demonstrate the test. The two lists are independent. In cell C6, the formula checks whether the developer in A6 appears anywhere in B6 through B9.
 
 ```excel
-=IF(COUNTIF($B$2:$B$5,A2)>0,"Conflict","Clear")
+=IF(A6="","",IF(COUNTIF($B$6:$B$9,A6)>0,"Conflict","Clear"))
 ```
 
-| A · Developer | B · Deployer | C · Developer check |
+**Try the retest.** Change B9 from U02 to U08. The conflict count should drop from one to zero.
+
+## Results
+
+I summarized **two change-control exceptions and one payroll design gap** in a one-slide management briefing.
+
+| Finding | Evidence | Business risk |
 |---|---|---|
-| U01 | U06 | Clear |
-| U02 | U05 | Conflict |
-| U03 | U07 | Clear |
-| U04 | U02 | Clear |
+| Conflicting access | One account held both development and deployment permissions. | A developer could bypass independent review. Access alone cannot establish misuse. |
+| Emergency approval | The sampled record lacked dated evidence for both required approvals. | Management could not verify timely oversight. The record alone cannot establish whether approvals were late. |
+| Payroll design review | The team accepted initial requirements without checking the final design against them. | A payroll error could reach production undetected. |
 
-**What I reported to management**  
-I summarized two change-control exceptions and one payroll design gap on a single slide. My first priority was to resolve the access conflict. For the approval issue, I requested dated records before concluding an approval was late or absent.
+In a separate purchasing review, I flagged a coordinator’s ability to help select a supplier and sign the related check. I also identified a shared ledger login that made invoice validation difficult to trace.
 
-**Scope**  
-This was a self-paced [Forage simulation](https://www.theforage.com/simulations/pwc-us/cybersecurity-consulting-sr1m) using fictional evidence. AI assisted with analysis, writing and file preparation. The recommendations were proposed in the simulation. The original training materials and submissions are kept private.
+## Recommendations
 
-[Back to the Cyber GRC portfolio](../../README.md)
+| Owner | Action | How to verify the fix |
+|---|---|---|
+| Access administrator | Confirm the required role, remove conflicting access and review recent deployments. | Rerun the comparison monthly and inspect release logs for independent review. |
+| Change manager | Retrieve the approval log and board minutes. Review overdue approvals daily. | Compare timestamps with deployment times on a wider sample. |
+| Payroll owner | Sign off on the final design before release. | Sample releases for signed requirements and test results. |
+| Finance lead | Separate purchasing from check signing, require individual logins and match orders, receipts and invoices. | Trace a payment through approval and independent bank reconciliation. |
+
+These recommendations were proposed in the simulation. Implementation and business impact were outside its scope.
+
+## Completion evidence
+
+[View the official certificate issued to Steve O A](evidence/PwC-Forage-Certificate.pdf) · [View the Forage program](https://www.theforage.com/simulations/pwc-us/cybersecurity-consulting-sr1m)
+
+<details>
+<summary>View confirmation of all four completed tasks</summary>
+
+![Forage confirmation of all four completed simulation tasks](evidence/Forage-completion.jpg)
+
+</details>
+
+This was a self-paced fictional exercise. AI assisted with analysis, writing and file preparation. The public workbook recreates the access test with invented IDs. The original simulation materials and submissions remain private.
+
+[GitHub profile](../../README.md) · [Project walkthroughs](../../PROJECTS.md)
