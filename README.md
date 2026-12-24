@@ -35,7 +35,7 @@ Hi, I’m Steve 👋 I’m a graduate student in Information Systems and Busines
 | Area | Selected work |
 | :--- | :--- |
 | **IT controls and audit** | [PwC US Cyber Security Consulting simulation on Forage](cyber-grc/change-management/README.md) — Found one account with conflicting permissions and one emergency change missing approval evidence. [Excel test](cyber-grc/change-management/evidence/Access-review.xlsx) · [Certificate](cyber-grc/change-management/evidence/PwC-Forage-Certificate.pdf) |
-| **Healthcare risk assessment** | [Riverside Health](cyber-grc/riverside-health/README.md) — Mapped six assets to potential disruptions in patient care and billing. [Day 1 asset inventory](cyber-grc/riverside-health/assets.md) |
+| **Healthcare risk assessment** | [Riverside Health](cyber-grc/riverside-health/README.md) — Mapped 11 findings from a simulated IT interview to six assets. [Day 1 inventory](cyber-grc/riverside-health/assets.md) · [Day 2 findings](cyber-grc/riverside-health/day-2.md) |
 | **AI governance and risk** | [CPT Myth-Buster](https://github.com/Steve0a/cpt-myth-buster) checks quotes against saved official sources. In my tests, the check blocked one unverified quote. A human reviews news labels before publication. |
 
 ### 🛠️ Tools
